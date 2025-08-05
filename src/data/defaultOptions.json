@@ -1,0 +1,31 @@
+{
+  "expiringTerms": {
+    "familyDefinition": "EMP",
+    "employees": 100,
+    "dependents": 100,
+    "sumInsuredType": "Uniform",
+    "sumInsured": 200000,
+    "sumInsuredCustom": "",
+    "sumInsuredComment": "",
+    "sumInsuredFamilyType": "Family Floater",
+    "domiciliaryTreatment": "Covered",
+    "domiciliaryLimit": "sum",
+    "domiciliaryComment": ""
+  },
+  "coverageOptions": [
+    {
+      "label": "Option 1",
+      "familyDefinition": "EMP",
+      "employees": 100,
+      "dependents": 100,
+      "sumInsuredType": "Uniform",
+      "sumInsured": 200000,
+      "sumInsuredCustom": "",
+      "sumInsuredComment": "",
+      "sumInsuredFamilyType": "Family Floater",
+      "domiciliaryTreatment": "Covered",
+      "domiciliaryLimit": "sum",
+      "domiciliaryComment": ""
+    }
+  ]
+}
